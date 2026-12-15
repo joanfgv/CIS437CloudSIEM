@@ -1,0 +1,9 @@
+logging:
+  receivers:
+    siem_journald:
+      type: systemd_journald
+
+  service:
+    pipelines:
+      default_pipeline:
+        receivers: [siem_journald]

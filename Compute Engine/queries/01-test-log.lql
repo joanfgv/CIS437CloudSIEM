@@ -1,0 +1,2 @@
+resource.type="gce_instance"
+SEARCH("SIEM_OPS_AGENT_TEST")
